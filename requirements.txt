@@ -1,0 +1,36 @@
+# Core dependencies for Network Traffic Anomaly Detection using Multimodal Learning
+# Thesis: 基于多模态学习的网络流量异常检测方法研究
+
+# Data processing and analysis
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Machine learning
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+lightgbm>=3.5.0
+
+# Deep learning (for advanced anomaly detection)
+torch>=2.0.0
+torchvision>=0.15.0
+tensorflow>=2.13.0  # Optional: for autoencoder-based anomaly detection
+
+# Network packet parsing
+pyshark>=0.4.5
+scapy>=2.5.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Performance metrics and evaluation
+tqdm>=4.65.0
+joblib>=1.3.0
+
+# For reporting
+jinja2>=3.1.2
+
+# Optional: for real-time traffic capture
+psutil>=5.9.0
